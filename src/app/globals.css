@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f3eee6;
+  --ink: #1c1915;
+  --muted: #6d655c;
+  --line: #e3d8cb;
+  --card: #fffcf8;
+  --moss: #24362c;
+  --clay: #8c3d2f;
+  --soft: #ebe4da;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-outfit), "Outfit", sans-serif;
+}
+
+.display {
+  font-family: var(--font-fraunces), Georgia, "Times New Roman", serif;
+  font-optical-sizing: auto;
+}
+
+::selection {
+  background: #e7d3c4;
+}
+
+:focus-visible {
+  outline: 2px solid var(--moss);
+  outline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
